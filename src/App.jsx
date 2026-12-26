@@ -225,7 +225,6 @@ function App() {
             <div className="profile-art">
               <img className="profile-photo" src="/preethi-ambati.jpg" alt="Portrait of Preethi Ambati" />
             </div>
-            <div className="profile-art-note"><Workflow size={17} /><span>Apps, automation<br />&amp; connected data</span></div>
           </div>
           <a href="#about" className="scroll-cue" aria-label="Scroll to about section"><span />SCROLL TO EXPLORE</a>
         </section>
