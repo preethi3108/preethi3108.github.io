@@ -1,0 +1,357 @@
+import { useEffect, useState } from 'react'
+import {
+  ArrowDown,
+  ArrowDownRight,
+  ArrowRight,
+  ArrowUpRight,
+  Award,
+  BriefcaseBusiness,
+  Check,
+  Code2,
+  ExternalLink,
+  Github,
+  Layers3,
+  Mail,
+  MapPin,
+  Menu,
+  Sparkles,
+  Workflow,
+  X,
+} from 'lucide-react'
+
+const experience = [
+  {
+    role: 'Senior Advisor',
+    company: 'Willis Towers Watson',
+    location: 'Mumbai, India',
+    dates: 'Jun 2025 — Present',
+    detail:
+      'Building AI-enabled Power Platform solutions that simplify enterprise work and make room for better decisions.',
+    points: [
+      'Designed cloud workflows and AI prompt experiences to streamline internal business processes.',
+      'Managed solution releases through Power Platform pipelines, versioning, and ALM practices.',
+      'Partnered with stakeholders and architects to shape secure, maintainable solutions.',
+      'Delivered 2 major Power Platform projects.',
+    ],
+  },
+  {
+    role: 'Software Engineer',
+    company: 'NuAIg',
+    location: 'Remote, India',
+    dates: 'Apr 2024 — Jun 2025',
+    detail:
+      'Connected apps, data, and intelligent automation to help teams move from repetitive tasks to reliable workflows.',
+    points: [
+      'Built Canvas and Model-Driven apps with validation, business rules, responsive UI, and role-based security.',
+      'Integrated Salesforce APIs and demonstrated AI Builder models for automated data extraction.',
+      'Owned design, development, testing, and deployment across 4 end-to-end projects.',
+    ],
+  },
+  {
+    role: 'Software Developer',
+    company: 'Burns & McDonnell',
+    location: 'Mumbai, India',
+    dates: 'Jul 2022 — Apr 2024',
+    detail:
+      'Created practical low-code applications and automations for enterprise teams.',
+    points: [
+      'Developed Canvas and Model-Driven apps and cloud flows for in-house clients.',
+      'Connected solutions to SharePoint Online, Dataverse, SQL Server, and Oracle.',
+      'Delivered 8 major projects and 2+ enhancements, including packaging and deployment.',
+    ],
+  },
+]
+
+const skillGroups = [
+  {
+    number: '01',
+    title: 'Power Platform',
+    icon: Layers3,
+    skills: ['Power Apps', 'Canvas & Model-Driven', 'Power Automate', 'Cloud & Desktop flows', 'Dataverse', 'AI Builder', 'Copilot Studio', 'Power Platform ALM'],
+  },
+  {
+    number: '02',
+    title: 'Integration & data',
+    icon: Workflow,
+    skills: ['SharePoint Online', 'SQL Server', 'Oracle', 'Salesforce APIs', 'HTML', 'CSS'],
+  },
+  {
+    number: '03',
+    title: 'Tools & ways of working',
+    icon: Code2,
+    skills: ['Git & GitHub', 'Azure DevOps', 'Jira', 'GitHub Copilot', 'Microsoft Copilot', 'Lyzr AI', 'Agile delivery'],
+  },
+]
+
+const projects = [
+  {
+    index: '01',
+    type: 'Intelligent automation',
+    title: 'Turning business processes into intelligent workflows',
+    description:
+      'Power Automate cloud flows and AI prompts designed to reduce repetitive work and support enterprise digital transformation.',
+    tags: ['Power Automate', 'AI prompts', 'ALM'],
+    icon: Sparkles,
+  },
+  {
+    index: '02',
+    type: 'Business applications',
+    title: 'Purpose-built apps for connected teams',
+    description:
+      'Responsive Canvas and Model-Driven apps with business rules, role-based access, and integrations across enterprise data sources.',
+    tags: ['Power Apps', 'Dataverse', 'Salesforce'],
+    icon: Layers3,
+  },
+  {
+    index: '03',
+    type: 'AI proof of concept',
+    title: 'Making document data easier to work with',
+    description:
+      'An AI Builder proof of concept exploring automated data extraction as part of an end-to-end intelligent automation workflow.',
+    tags: ['AI Builder', 'Power Platform', 'Automation'],
+    icon: Workflow,
+  },
+]
+
+const certifications = [
+  { code: 'PL-900', name: 'Microsoft Power Platform Fundamentals', issuer: 'Microsoft' },
+  { code: 'GH-900', name: 'GitHub Foundations', issuer: 'GitHub' },
+  { code: 'GH-300', name: 'GitHub Copilot', issuer: 'GitHub' },
+]
+
+function SectionHeading({ eyebrow, title, intro, number }) {
+  return (
+    <div className="section-heading reveal">
+      <div>
+        <p className="eyebrow"><span>{number}</span>{eyebrow}</p>
+        <h2>{title}</h2>
+      </div>
+      {intro && <p className="section-intro">{intro}</p>}
+    </div>
+  )
+}
+
+function App() {
+  const [menuOpen, setMenuOpen] = useState(false)
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible')
+            observer.unobserve(entry.target)
+          }
+        })
+      },
+      { threshold: 0.12 },
+    )
+    document.querySelectorAll('.reveal').forEach((element) => observer.observe(element))
+    return () => observer.disconnect()
+  }, [])
+
+  const closeMenu = () => setMenuOpen(false)
+
+  return (
+    <>
+      <a className="skip-link" href="#main">Skip to content</a>
+      <header className="site-header">
+        <a className="wordmark" href="#home" onClick={closeMenu} aria-label="Preethi Ambati, home">
+          PA<span>.</span>
+        </a>
+        <button
+          className="menu-toggle"
+          type="button"
+          aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}
+          aria-controls="main-navigation"
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          {menuOpen ? <X size={22} /> : <Menu size={22} />}
+        </button>
+        <nav id="main-navigation" className={menuOpen ? 'main-nav is-open' : 'main-nav'} aria-label="Main navigation">
+          {[
+            ['About', '#about'],
+            ['Expertise', '#expertise'],
+            ['Experience', '#experience'],
+            ['Work', '#work'],
+          ].map(([label, href]) => (
+            <a key={href} href={href} onClick={closeMenu}>{label}</a>
+          ))}
+          <a className="nav-contact" href="#contact" onClick={closeMenu}>
+            Let’s talk <ArrowUpRight size={15} />
+          </a>
+        </nav>
+      </header>
+
+      <main id="main" className="min-h-screen">
+        <section className="hero page-gutter" id="home">
+          <div className="hero-copy reveal">
+            <p className="eyebrow"><span className="status-dot" />SENIOR POWER PLATFORM ENGINEER <span className="eyebrow-divider">/</span> MUMBAI, INDIA</p>
+            <h1>Engineering<br />intelligent <span>solutions.</span></h1>
+            <p className="hero-role">Senior Power Platform Engineer / Advisor</p>
+            <p className="hero-location">Senior Advisor at Willis Towers Watson · Mumbai, India</p>
+            <p className="hero-intro">
+              I turn complex business needs into thoughtful apps, connected workflows, and AI-powered experiences.
+            </p>
+            <div className="hero-actions">
+              <a className="button button-dark" href="#work">Explore my work <ArrowDownRight size={17} /></a>
+              <a className="text-link" href="/Preethi_Ambati_Resume.pdf" download>
+                Download résumé <ArrowDown size={15} />
+              </a>
+            </div>
+            <div className="hero-meta">
+              <span><span className="meta-mark">04+</span> years building</span>
+              <span><span className="meta-mark">12+</span> projects delivered</span>
+            </div>
+          </div>
+
+          <div className="hero-art reveal" aria-label="Preethi Ambati profile illustration">
+            <div className="profile-art">
+              <div className="profile-art-orbit" />
+              <span className="profile-monogram">PA</span>
+              <span className="profile-art-caption">POWER PLATFORM<br />ENGINEERING</span>
+              <span className="profile-art-index">MUMBAI · INDIA</span>
+            </div>
+            <div className="profile-art-note"><Workflow size={17} /><span>Apps, automation<br />&amp; connected data</span></div>
+          </div>
+          <a href="#about" className="scroll-cue" aria-label="Scroll to about section"><span />SCROLL TO EXPLORE</a>
+        </section>
+
+        <section className="about section-wrap page-gutter" id="about">
+          <SectionHeading
+            number="01"
+            eyebrow="A little about me"
+            title={<>Technology should<br />make work feel <em>lighter.</em></>}
+            intro="I’m Preethi, a Power Platform engineer who enjoys making complicated processes feel simple. I bring together low-code apps, automation, and connected data to solve real operational challenges."
+          />
+          <div className="about-bottom reveal">
+            <div className="about-note">
+              <Sparkles size={18} />
+              <p>From first conversation to release day, I care about solutions that are useful, maintainable, and genuinely adopted.</p>
+            </div>
+            <div className="about-facts">
+              <div><span>Based in</span><strong><MapPin size={14} /> Mumbai, India</strong></div>
+              <div><span>Education</span><strong>BE, Computer Engineering</strong></div>
+              <div><span>University</span><strong>University of Mumbai · CGPA 9.45</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <section className="expertise section-wrap page-gutter" id="expertise">
+          <SectionHeading
+            number="02"
+            eyebrow="What I bring"
+            title={<>A toolkit for<br /><em>meaningful</em> momentum.</>}
+            intro="The right platform is only part of the solution. I connect technology choices with thoughtful delivery and the people who use them."
+          />
+          <div className="skill-grid">
+            {skillGroups.map(({ number, title, icon: Icon, skills }, index) => (
+              <article className="skill-card reveal" key={title} style={{ transitionDelay: `${index * 100}ms` }}>
+                <div className="skill-card-top"><span>{number}</span><Icon size={21} strokeWidth={1.5} /></div>
+                <h3>{title}</h3>
+                <div className="tag-list">{skills.map((skill) => <span key={skill}>{skill}</span>)}</div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="experience section-wrap page-gutter" id="experience">
+          <SectionHeading
+            number="03"
+            eyebrow="The journey so far"
+            title={<>Built through<br /><em>real-world</em> impact.</>}
+            intro="Four years of partnering with teams across technology, engineering, and insurance—delivering solutions from discovery through deployment."
+          />
+          <div className="timeline">
+            {experience.map((job, index) => (
+              <article className="timeline-item reveal" key={job.company}>
+                <div className="timeline-marker">{String(index + 1).padStart(2, '0')}</div>
+                <div className="timeline-main">
+                  <div className="job-heading">
+                    <div><h3>{job.role}</h3><p>{job.company} <span>·</span> {job.location}</p></div>
+                    <time>{job.dates}</time>
+                  </div>
+                  <p className="job-detail">{job.detail}</p>
+                  <ul>{job.points.map((point) => <li key={point}><Check size={14} />{point}</li>)}</ul>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="work section-wrap page-gutter" id="work">
+          <SectionHeading
+            number="04"
+            eyebrow="Selected work"
+            title={<>Solutions with<br /><em>purpose.</em></>}
+            intro="A few themes from projects delivered across enterprise environments. Client-specific details are kept private."
+          />
+          <div className="project-list">
+            {projects.map(({ index, type, title, description, tags, icon: Icon }) => (
+              <article className="project-card reveal" key={index}>
+                <div className="project-index">{index}</div>
+                <div className="project-info">
+                  <p className="project-type">{type}</p>
+                  <h3>{title}</h3>
+                  <p className="project-description">{description}</p>
+                  <div className="tag-list">{tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+                </div>
+                <div className="project-mark"><Icon size={25} strokeWidth={1.4} /><ArrowUpRight size={16} /></div>
+              </article>
+            ))}
+          </div>
+          <p className="work-note"><BriefcaseBusiness size={15} /> 12+ end-to-end automation projects delivered across three organizations.</p>
+        </section>
+
+        <section className="credentials section-wrap page-gutter" id="credentials">
+          <SectionHeading
+            number="05"
+            eyebrow="Learning & credentials"
+            title={<>Curiosity, <em>certified.</em></>}
+            intro="A growing foundation in the tools shaping modern work."
+          />
+          <div className="cert-grid">
+            {certifications.map((cert, index) => (
+              <article className="cert-card reveal" key={cert.code} style={{ transitionDelay: `${index * 90}ms` }}>
+                <div className="cert-icon"><Award size={20} strokeWidth={1.5} /></div>
+                <p>{cert.issuer} <span>· {cert.code}</span></p>
+                <h3>{cert.name}</h3>
+                <span className="cert-status"><Check size={12} /> Credential earned</span>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="contact page-gutter" id="contact">
+          <div className="contact-inner reveal">
+            <p className="eyebrow"><span>06</span> A GOOD PLACE TO START</p>
+            <h2>Have a challenge<br />worth <em>solving?</em></h2>
+            <p className="contact-copy">I’m always happy to talk about thoughtful automation, Power Platform, and what your team is building next.</p>
+            <a className="button button-light" href="mailto:preethiambati3108@gmail.com">
+              Start a conversation <ArrowRight size={17} />
+            </a>
+            <div className="contact-details">
+              <a href="mailto:preethiambati3108@gmail.com"><Mail size={15} /> preethiambati3108@gmail.com</a>
+              <a href="tel:+918424889032">+91 84248 89032</a>
+            </div>
+            <div className="contact-orb" aria-hidden="true"><ArrowUpRight size={36} strokeWidth={1} /></div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="site-footer page-gutter">
+        <a className="wordmark" href="#home">PA<span>.</span></a>
+        <p>Thoughtfully engineered in Mumbai, India.</p>
+        <div className="footer-links">
+          <a href="mailto:preethiambati3108@gmail.com" aria-label="Email Preethi"><Mail size={17} /></a>
+          <a href="https://github.com/preethi3108" target="_blank" rel="noreferrer" aria-label="GitHub profile"><Github size={17} /></a>
+          <a href="#home" aria-label="Back to top"><ExternalLink size={16} /></a>
+        </div>
+        <span className="copyright">© {new Date().getFullYear()} Preethi Ambati</span>
+      </footer>
+    </>
+  )
+}
+
+export default App
