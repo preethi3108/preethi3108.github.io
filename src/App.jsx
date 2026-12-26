@@ -118,7 +118,7 @@ const certifications = [
     code: 'PL-900',
     name: 'Microsoft Power Platform Fundamentals',
     issuer: 'Microsoft',
-    href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/98010277f098dfe2',
+    href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/ece3978285553f4c',
   },
   {
     code: 'GH-900',
