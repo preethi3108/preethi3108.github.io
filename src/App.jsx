@@ -21,7 +21,7 @@ import {
 
 const experience = [
   {
-    role: 'Senior Advisor',
+    role: 'Senior Associate',
     company: 'Willis Towers Watson',
     location: 'Mumbai, India',
     dates: 'Jun 2025 — Present',
@@ -190,7 +190,7 @@ function App() {
             <p className="eyebrow"><span className="status-dot" />SENIOR POWER PLATFORM ENGINEER <span className="eyebrow-divider">/</span> MUMBAI, INDIA</p>
             <h1>Engineering<br />intelligent <span>solutions.</span></h1>
             <p className="hero-role">Senior Power Platform Engineer</p>
-            <p className="hero-location">Willis Towers Watson · Mumbai, India</p>
+            <p className="hero-location">Senior Associate at Willis Towers Watson · Mumbai, India</p>
             <p className="hero-intro">
               I turn complex business needs into thoughtful apps, connected workflows, and AI-powered experiences.
             </p>
