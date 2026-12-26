@@ -63,14 +63,8 @@ button { font: inherit; }
 .hero-meta span { display: inline-flex; align-items: baseline; gap: 6px; }
 .meta-mark { color: var(--ink); font-size: 15px; font-weight: 730; }
 .hero-art { grid-area: portrait; min-width: 0; position: relative; justify-self: start; width: 100%; max-width: 450px; }
-.profile-art { min-height: 375px; position: relative; overflow: hidden; display: grid; place-items: center; background: #e9ecef; }
-.profile-art::before, .profile-art::after { content: ""; position: absolute; width: 70%; aspect-ratio: 1; border: 1px solid rgba(50, 79, 92, .18); border-radius: 50%; }
-.profile-art::before { top: 10%; left: 15%; }
-.profile-art::after { top: 18%; left: 23%; width: 54%; }
-.profile-art-orbit { position: absolute; width: 83%; aspect-ratio: 1; border: 1px dashed rgba(50, 79, 92, .2); border-radius: 50%; transform: rotate(-24deg) scaleY(.45); }
-.profile-monogram { position: relative; z-index: 1; color: var(--accent); font-size: clamp(100px, 17vw, 190px); font-weight: 750; line-height: 1; letter-spacing: -.12em; padding-right: .12em; }
-.profile-art-caption { position: absolute; left: 20px; bottom: 19px; color: var(--accent); font-size: 8px; line-height: 1.6; font-weight: 740; letter-spacing: 1.3px; }
-.profile-art-index { position: absolute; right: 20px; bottom: 22px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: 1px; }
+.profile-art { aspect-ratio: 1; position: relative; overflow: hidden; background: #fff; }
+.profile-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
 .profile-art-note { position: absolute; right: -10px; top: 24px; display: flex; align-items: center; gap: 9px; padding: 12px 15px; background: var(--surface); border: 1px solid var(--line); color: var(--accent); box-shadow: 0 5px 16px rgba(33, 37, 41, .05); }
 .profile-art-note span { color: var(--text); font-size: 10px; font-weight: 600; line-height: 1.4; }
 .scroll-cue { display: none; }
@@ -163,7 +157,7 @@ button { font: inherit; }
   .hero { min-height: 0; grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "portrait"; gap: 26px; padding-top: 42px; padding-bottom: 42px; }
   .hero-copy { max-width: 740px; }
   .hero-art { max-width: 620px; justify-self: center; }
-  .profile-art { min-height: 300px; }
+  .profile-art { min-height: 0; }
 }
 @media (max-width: 720px) {
   :root { scroll-padding-top: 115px; }
@@ -177,7 +171,7 @@ button { font: inherit; }
   .hero { gap: 22px; padding-top: 33px; padding-bottom: 34px; }
   .hero h1 { font-size: clamp(46px, 11.5vw, 72px); }
   .hero-intro { font-size: 13px; }
-  .profile-art { min-height: 260px; }
+  .profile-art { min-height: 0; }
   .profile-art-note { right: -5px; top: 15px; }
   .section-wrap { padding-top: 32px; padding-bottom: 32px; }
   .section-heading { grid-template-columns: 1fr; gap: 10px; margin-bottom: 20px; }

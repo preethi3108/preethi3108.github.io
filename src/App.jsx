@@ -79,7 +79,7 @@ const skillGroups = [
     number: '03',
     title: 'Tools & ways of working',
     icon: Code2,
-    skills: ['Git & GitHub', 'Azure DevOps', 'Jira', 'GitHub Copilot', 'Microsoft Copilot', 'Lyzr AI', 'Agile delivery'],
+    skills: ['Git & GitHub', 'Azure DevOps', 'Jira', 'GitHub Copilot', 'Microsoft Copilot', 'Agile delivery'],
   },
 ]
 
@@ -189,8 +189,8 @@ function App() {
           <div className="hero-copy reveal">
             <p className="eyebrow"><span className="status-dot" />SENIOR POWER PLATFORM ENGINEER <span className="eyebrow-divider">/</span> MUMBAI, INDIA</p>
             <h1>Engineering<br />intelligent <span>solutions.</span></h1>
-            <p className="hero-role">Senior Power Platform Engineer / Advisor</p>
-            <p className="hero-location">Senior Advisor at Willis Towers Watson · Mumbai, India</p>
+            <p className="hero-role">Senior Power Platform Engineer</p>
+            <p className="hero-location">Willis Towers Watson · Mumbai, India</p>
             <p className="hero-intro">
               I turn complex business needs into thoughtful apps, connected workflows, and AI-powered experiences.
             </p>
@@ -206,12 +206,9 @@ function App() {
             </div>
           </div>
 
-          <div className="hero-art reveal" aria-label="Preethi Ambati profile illustration">
+          <div className="hero-art reveal">
             <div className="profile-art">
-              <div className="profile-art-orbit" />
-              <span className="profile-monogram">PA</span>
-              <span className="profile-art-caption">POWER PLATFORM<br />ENGINEERING</span>
-              <span className="profile-art-index">MUMBAI · INDIA</span>
+              <img className="profile-photo" src="/preethi-ambati.jpg" alt="Portrait of Preethi Ambati" />
             </div>
             <div className="profile-art-note"><Workflow size={17} /><span>Apps, automation<br />&amp; connected data</span></div>
           </div>
@@ -333,7 +330,6 @@ function App() {
             </a>
             <div className="contact-details">
               <a href="mailto:preethiambati3108@gmail.com"><Mail size={15} /> preethiambati3108@gmail.com</a>
-              <a href="tel:+918424889032">+91 84248 89032</a>
             </div>
             <div className="contact-orb" aria-hidden="true"><ArrowUpRight size={36} strokeWidth={1} /></div>
           </div>
