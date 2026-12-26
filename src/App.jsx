@@ -172,7 +172,7 @@ function App() {
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header">
         <a className="wordmark" href="#home" onClick={closeMenu} aria-label="Preethi Ambati, home">
-          PA<span>.</span>
+          Preethi Ambati
         </a>
         <button
           className="menu-toggle"
@@ -359,7 +359,7 @@ function App() {
       </main>
 
       <footer className="site-footer page-gutter">
-        <a className="wordmark" href="#home">PA<span>.</span></a>
+        <a className="wordmark" href="#home">Preethi Ambati</a>
         <p>Thoughtfully engineered in Mumbai, India.</p>
         <div className="footer-links">
           <a href="mailto:preethiambati3108@gmail.com" aria-label="Email Preethi"><Mail size={17} /></a>
