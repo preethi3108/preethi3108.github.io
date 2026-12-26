@@ -114,9 +114,24 @@ const projects = [
 ]
 
 const certifications = [
-  { code: 'PL-900', name: 'Microsoft Power Platform Fundamentals', issuer: 'Microsoft' },
-  { code: 'GH-900', name: 'GitHub Foundations', issuer: 'GitHub' },
-  { code: 'GH-300', name: 'GitHub Copilot', issuer: 'GitHub' },
+  {
+    code: 'PL-900',
+    name: 'Microsoft Power Platform Fundamentals',
+    issuer: 'Microsoft',
+    href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/98010277f098dfe2',
+  },
+  {
+    code: 'GH-900',
+    name: 'GitHub Foundations',
+    issuer: 'GitHub',
+    href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/98010277f098dfe2',
+  },
+  {
+    code: 'GH-300',
+    name: 'GitHub Copilot',
+    issuer: 'GitHub',
+    href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/16509faab545e46f',
+  },
 ]
 
 function SectionHeading({ eyebrow, title, intro, number }) {
@@ -310,12 +325,19 @@ function App() {
           />
           <div className="cert-grid">
             {certifications.map((cert, index) => (
-              <article className="cert-card reveal" key={cert.code} style={{ transitionDelay: `${index * 90}ms` }}>
+              <a
+                className="cert-card reveal"
+                key={cert.code}
+                href={cert.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ transitionDelay: `${index * 90}ms` }}
+              >
                 <div className="cert-icon"><Award size={20} strokeWidth={1.5} /></div>
                 <p>{cert.issuer} <span>· {cert.code}</span></p>
                 <h3>{cert.name}</h3>
-                <span className="cert-status"><Check size={12} /> Credential earned</span>
-              </article>
+                <span className="cert-status">View credential <ExternalLink size={12} /></span>
+              </a>
             ))}
           </div>
         </section>
