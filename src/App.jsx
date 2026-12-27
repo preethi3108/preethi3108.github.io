@@ -4,7 +4,6 @@ import {
   ArrowDownRight,
   ArrowRight,
   ArrowUpRight,
-  Award,
   BriefcaseBusiness,
   Check,
   Code2,
@@ -118,18 +117,21 @@ const certifications = [
     code: 'PL-900',
     name: 'Microsoft Power Platform Fundamentals',
     issuer: 'Microsoft',
+    badge: '/PL-900 Badge.png',
     href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/ece3978285553f4c',
   },
   {
     code: 'GH-900',
     name: 'GitHub Foundations',
     issuer: 'GitHub',
+    badge: '/GH-900 Certification Badge.png',
     href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/98010277f098dfe2',
   },
   {
     code: 'GH-300',
     name: 'GitHub Copilot',
     issuer: 'GitHub',
+    badge: '/GH-300 Certification Badge.png',
     href: 'https://learn.microsoft.com/en-us/users/ambatipreethij-1979/credentials/16509faab545e46f',
   },
 ]
@@ -223,7 +225,7 @@ function App() {
 
           <div className="hero-art reveal">
             <div className="profile-art">
-              <img className="profile-photo" src="/preethi-ambati.jpg" alt="Portrait of Preethi Ambati" />
+              <img className="profile-photo" src="/Preethi-Ambati_Profile.jpeg" alt="Portrait of Preethi Ambati" />
             </div>
           </div>
           <a href="#about" className="scroll-cue" aria-label="Scroll to about section"><span />SCROLL TO EXPLORE</a>
@@ -244,7 +246,7 @@ function App() {
             <div className="about-facts">
               <div><span>Based in</span><strong><MapPin size={14} /> Mumbai, India</strong></div>
               <div><span>Education</span><strong>BE, Computer Engineering</strong></div>
-              <div><span>University</span><strong>University of Mumbai · CGPA 9.45</strong></div>
+              <div><span>University</span><strong>University of Mumbai</strong></div>
             </div>
           </div>
         </section>
@@ -332,7 +334,7 @@ function App() {
                 rel="noopener noreferrer"
                 style={{ transitionDelay: `${index * 90}ms` }}
               >
-                <div className="cert-icon"><Award size={20} strokeWidth={1.5} /></div>
+                <img className="cert-badge" src={cert.badge} alt={`${cert.name} certification badge`} />
                 <p>{cert.issuer} <span>· {cert.code}</span></p>
                 <h3>{cert.name}</h3>
                 <span className="cert-status">View credential <ExternalLink size={12} /></span>
