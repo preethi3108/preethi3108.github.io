@@ -39,7 +39,7 @@ const experience = [
     location: 'Remote, India',
     dates: 'Apr 2024 — Jun 2025',
     detail:
-      'Connected apps, data, and intelligent automation to help teams move from repetitive tasks to reliable workflows.',
+      'Connected apps, data, and intelligent automation for a U.S.-based senior living healthcare organization, helping teams move from repetitive tasks to reliable workflows.',
     points: [
       'Built Canvas and Model-Driven apps with validation, business rules, responsive UI, and role-based security.',
       'Integrated Salesforce APIs and demonstrated AI Builder models for automated data extraction.',
@@ -225,7 +225,7 @@ function App() {
 
           <div className="hero-art reveal">
             <div className="profile-art">
-              <img className="profile-photo" src="/Preethi-Ambati_Profile.jpeg" alt="Portrait of Preethi Ambati" />
+              <img className="profile-photo" src="/Preethi_Ambati.png" alt="Portrait of Preethi Ambati" />
             </div>
           </div>
           <a href="#about" className="scroll-cue" aria-label="Scroll to about section"><span />SCROLL TO EXPLORE</a>
@@ -234,9 +234,9 @@ function App() {
         <section className="about section-wrap page-gutter" id="about">
           <SectionHeading
             number="01"
-            eyebrow="A little about me"
+            eyebrow="Professional summary"
             title={<>Technology should<br />make work feel <em>lighter.</em></>}
-            intro="I’m Preethi, a Power Platform engineer who enjoys making complicated processes feel simple. I bring together low-code apps, automation, and connected data to solve real operational challenges."
+            intro="I am a Senior Power Platform Engineer with 4+ years of experience designing and developing scalable business solutions using Power Apps, Power Automate, Dataverse, and AI-driven technologies. Passionate about process automation, system integration, and digital transformation, I build efficient, secure, and user-friendly solutions that simplify complex business processes."
           />
           <div className="about-bottom reveal">
             <div className="about-note">
@@ -274,7 +274,7 @@ function App() {
             number="03"
             eyebrow="The journey so far"
             title={<>Built through<br /><em>real-world</em> impact.</>}
-            intro="Four years of partnering with teams across technology, engineering, and insurance—delivering solutions from discovery through deployment."
+            intro="Four years of partnering with teams across technology, engineering, insurance, and U.S. senior living healthcare—delivering solutions from discovery through deployment."
           />
           <div className="timeline">
             {experience.map((job, index) => (
