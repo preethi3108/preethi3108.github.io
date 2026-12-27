@@ -21,16 +21,19 @@ import {
 const experience = [
   {
     role: 'Senior Associate',
-    company: 'Willis Towers Watson',
+    company: 'Willis Towers Watson (WTW)',
     location: 'Mumbai, India',
     dates: 'Jun 2025 — Present',
     detail:
-      'Building AI-enabled Power Platform solutions that simplify enterprise work and make room for better decisions.',
+      'Building AI-driven Microsoft Power Platform solutions to streamline business processes and support enterprise digital transformation.',
     points: [
-      'Designed cloud workflows and AI prompt experiences to streamline internal business processes.',
-      'Managed solution releases through Power Platform pipelines, versioning, and ALM practices.',
-      'Partnered with stakeholders and architects to shape secure, maintainable solutions.',
+      'Designed and developed scalable Power Automate cloud workflows for internal business processes, contributing to solution design and governance standards.',
       'Delivered 2 major Power Platform projects.',
+      'Delivered an email-triage automation for North America and Great Britain, achieving 99% classification accuracy across 150+ shared mailboxes.',
+      'Resolved Power Automate throttling issues with a scalable, optimized solution for reliable, high-volume mailbox processing.',
+      'An initial estimate indicates 10+ hours per week of manual triage time saved; this figure is pending validation against actual email volumes and baseline handling time.',
+      'Managed solution deployments through Power Platform pipelines, including versioning and release management (ALM).',
+      'Collaborated with business stakeholders, solution architects, and business analysts to shape secure, maintainable solutions.',
     ],
   },
   {
@@ -41,9 +44,11 @@ const experience = [
     detail:
       'Connected apps, data, and intelligent automation for a U.S.-based senior living healthcare organization, helping teams move from repetitive tasks to reliable workflows.',
     points: [
-      'Built Canvas and Model-Driven apps with validation, business rules, responsive UI, and role-based security.',
-      'Integrated Salesforce APIs and demonstrated AI Builder models for automated data extraction.',
-      'Owned design, development, testing, and deployment across 4 end-to-end projects.',
+      'Designed and optimized Power Automate Desktop flows to streamline business processes, reduce manual effort, and improve operational efficiency.',
+      'Built Canvas and Model-Driven Power Apps with data validation, business rules, responsive UI, and role-based security.',
+      'Integrated Salesforce APIs with Power Apps and Power Automate for data retrieval, processing, and cross-portal synchronization.',
+      'Developed and demonstrated AI Builder models for automated data extraction as a proof of concept.',
+      'Delivered 4 end-to-end automation projects, owning design, development, unit testing, and deployment, and supported 1 ongoing enterprise project.',
     ],
   },
   {
@@ -52,11 +57,13 @@ const experience = [
     location: 'Mumbai, India',
     dates: 'Jul 2022 — Apr 2024',
     detail:
-      'Created practical low-code applications and automations for enterprise teams.',
+      'Delivered Power Platform applications and automations for enterprise clients, from requirements gathering through deployment.',
     points: [
-      'Developed Canvas and Model-Driven apps and cloud flows for in-house clients.',
-      'Connected solutions to SharePoint Online, Dataverse, SQL Server, and Oracle.',
-      'Delivered 8 major projects and 2+ enhancements, including packaging and deployment.',
+      'Developed Canvas and Model-Driven Power Apps and Power Automate cloud flows for enterprise clients.',
+      'Integrated Power Apps with SharePoint Online, Dataverse, SQL Server, and Oracle.',
+      'Managed application lifecycle activities, including solution packaging, deployment, and enhancements.',
+      'Gathered and analyzed business requirements and translated them into scalable Power Platform solutions.',
+      'Delivered 8 major projects and 2+ enhancements, meeting quality and timeline expectations.',
     ],
   },
 ]
