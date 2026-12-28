@@ -10,6 +10,7 @@ import {
   ExternalLink,
   Github,
   Layers3,
+  Linkedin,
   Mail,
   MapPin,
   Menu,
@@ -372,6 +373,7 @@ function App() {
         <div className="footer-links">
           <a href="mailto:preethiambati3108@gmail.com" aria-label="Email Preethi"><Mail size={17} /></a>
           <a href="https://github.com/preethi3108" target="_blank" rel="noreferrer" aria-label="GitHub profile"><Github size={17} /></a>
+          <a href="https://www.linkedin.com/in/preethiambati1a6241205/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile"><Linkedin size={17} /></a>
           <a href="#home" aria-label="Back to top"><ExternalLink size={16} /></a>
         </div>
         <span className="copyright">© {new Date().getFullYear()} Preethi Ambati</span>
